@@ -1,0 +1,57 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#253e36">
+  <meta name="description" content="Cafetería ABBA: un lugar para disfrutar comida casera, café y buenos momentos. Consulta el menú y solicita tu reservación.">
+  <title>Cafetería ABBA | Sabor que reúne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Cafetería ABBA, inicio"><span class="brand-mark">A</span><span>CAFETERÍA <b>ABBA</b></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú"><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <a href="#menu">Menú</a><a href="#historia">Nuestra casa</a><a href="#visitanos">Visítanos</a><a class="nav-cta" href="#reservar">Reservar mesa <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="contenido">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> UN RINCÓN PARA DISFRUTAR</p>
+        <h1>El sabor de<br><em>sentirse en casa.</em></h1>
+        <p class="hero-text">Buenos momentos, comida hecha con cariño y una mesa que siempre espera por ti.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">Explorar el menú <span>↓</span></a><a class="text-link" href="#reservar">Planifica tu visita <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-line"></span><span>Un lugar para compartir<br><b>cada día sabe mejor aquí</b></span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Fotografía de una mesa con café y comida casera">
+        <div class="photo-frame"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1400&q=85" alt="Café servido en una mesa cálida" fetchpriority="high"><div class="photo-tag"><span>DESDE EL PRIMER SORBO</span><b>Una pausa<br>que se disfruta</b></div></div>
+        <div class="round-stamp" aria-hidden="true"><span>ABBA · SABOR · ENCUENTRO ·</span><b>Hecho<br>con cariño</b></div>
+      </div>
+      <div class="hero-index">01 <span></span> 03</div>
+    </section>
+    <section class="intro section-wrap" id="historia">
+      <p class="eyebrow">QUÉ BUENO QUE LLEGASTE</p><div class="intro-content"><h2>Más que una comida,<br><em>un buen momento.</em></h2><div><p>En Cafetería ABBA creemos que las cosas sencillas se vuelven especiales cuando se comparten. Ven por tu antojo favorito, una charla tranquila o simplemente un café bien servido.</p><a class="text-link" href="#visitanos">Conoce cómo llegar <span>↗</span></a></div></div>
+    </section>
+    <section class="menu-section" id="menu"><div class="section-wrap"><div class="section-heading"><div><p class="eyebrow">HECHO PARA DISFRUTAR</p><h2>Algo rico<br><em>te espera.</em></h2></div><p>Encuentra tu favorito y haz de cualquier día una buena ocasión.</p></div>
+      <div class="menu-grid">
+        <article class="menu-card menu-feature"><div class="menu-image"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=1000&q=80" alt="Desayuno servido en plato" loading="lazy"><span class="menu-number">01 / MAÑANAS</span></div><div class="menu-card-copy"><h3>Desayunos</h3><p>Empieza el día con algo preparado al momento y con mucho sabor.</p><span class="menu-arrow">↗</span></div></article>
+        <article class="menu-card"><div class="menu-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="Comida fresca y colorida" loading="lazy"><span class="menu-number">02 / A LA MESA</span></div><div class="menu-card-copy"><h3>Platillos</h3><p>Sabores reconfortantes para compartir durante el almuerzo.</p><span class="menu-arrow">↗</span></div></article>
+        <article class="menu-card"><div class="menu-image"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80" alt="Taza de café recién servido" loading="lazy"><span class="menu-number">03 / PARA ACOMPAÑAR</span></div><div class="menu-card-copy"><h3>Café y antojos</h3><p>Una pausa rica, algo dulce y tiempo para disfrutar.</p><span class="menu-arrow">↗</span></div></article>
+      </div><p class="menu-disclaimer">El menú puede cambiar según disponibilidad. Escríbenos para consultar opciones y precios del día.</p>
+    </div></section>
+    <section class="quote-section"><div class="quote-mark">“</div><blockquote>Las mejores conversaciones<br>siempre encuentran <em>una mesa.</em></blockquote><p>CAFETERÍA ABBA · UN LUGAR PARA COMPARTIR</p></section>
+    <section class="visit-section section-wrap" id="visitanos"><div class="visit-copy"><p class="eyebrow">TE GUARDAMOS UN LUGAR</p><h2>Ven como eres.<br><em>Quédate un rato.</em></h2><p>Estamos listos para recibirte. Consulta la ubicación, pregunta por nuestros horarios y coordina tu próxima visita.</p><a class="button button-outline" href="https://maps.app.goo.gl/vfR9v4gqZ5btrC4L6" target="_blank" rel="noopener">Abrir ubicación <span>↗</span></a></div><div class="visit-card"><div class="visit-card-top"><span class="pin-icon">+</span><span>ENCUÉNTRANOS</span></div><h3>Cafetería<br>ABBA</h3><p>Guatemala</p><a href="https://maps.app.goo.gl/vfR9v4gqZ5btrC4L6" target="_blank" rel="noopener">Ver en Google Maps <span>↗</span></a><div class="map-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><b>ABBA</b></div></div></section>
+    <section class="reservation" id="reservar"><div class="section-wrap reservation-inner"><div class="reservation-copy"><p class="eyebrow">NOS ENCANTARÁ RECIBIRTE</p><h2>Tu mesa,<br><em>está a un mensaje.</em></h2><p>Cuéntanos cuándo vienes y cuántas personas te acompañan. Te ayudamos a coordinar por WhatsApp.</p><div class="contact-hint"><span>RESPUESTA DIRECTA</span><b>WhatsApp · Reservaciones</b></div></div>
+      <form class="booking-form" id="booking-form"><div class="form-row"><label>Tu nombre<input name="name" autocomplete="name" placeholder="¿Cómo te llamas?" required maxlength="60"></label><label>Personas<select name="guests" required><option value="" disabled selected>Selecciona</option><option>1 persona</option><option>2 personas</option><option>3 personas</option><option>4 personas</option><option>5 personas</option><option>6 personas</option><option>7 o más personas</option></select></label></div><div class="form-row"><label>Fecha<input type="date" name="date" required></label><label>Hora<input type="time" name="time" required></label></div><label>Algo que debamos saber <span class="optional">(opcional)</span><textarea name="notes" rows="3" placeholder="Ocasión especial, preferencias…" maxlength="300"></textarea></label><button class="button button-dark submit-button" type="submit">Solicitar por WhatsApp <span>↗</span></button><p class="form-footnote">La solicitud se enviará por WhatsApp para confirmar disponibilidad.</p></form>
+    </div></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">A</span><span>CAFETERÍA <b>ABBA</b></span></a><p>Un buen momento comienza en la mesa.</p><div class="footer-links"><a href="https://maps.app.goo.gl/vfR9v4gqZ5btrC4L6" target="_blank" rel="noopener">Ubicación ↗</a><a href="#reservar">Reservaciones ↑</a></div><small>© <span id="year"></span> Cafetería ABBA</small></footer>
+</body>
+</html>
